@@ -60,7 +60,7 @@ docker compose up --build
 # Create database
 psql -U postgres
 CREATE DATABASE finsight_db;
-CREATE USER postgres WITH PASSWORD 'Vedansh@0410';
+CREATE USER postgres WITH PASSWORD '';
 GRANT ALL PRIVILEGES ON DATABASE finsight_db TO postgres;
 \q
 ```

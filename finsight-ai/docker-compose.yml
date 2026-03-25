@@ -10,7 +10,7 @@ services:
     environment:
       POSTGRES_DB:       finsight_db
       POSTGRES_USER:     postgres
-      POSTGRES_PASSWORD: Vedansh@0410
+      POSTGRES_PASSWORD: 
     ports:
       - "5432:5432"
     volumes:
@@ -34,7 +34,7 @@ services:
     environment:
       SPRING_DATASOURCE_URL:      jdbc:postgresql://postgres:5432/finsight_db
       SPRING_DATASOURCE_USERNAME: postgres
-      SPRING_DATASOURCE_PASSWORD: Vedansh@0410
+      SPRING_DATASOURCE_PASSWORD: 
       ML_SERVICE_URL:             http://ml-service:5000
       JWT_SECRET:                 FinSightAI_SuperSecret_2024_HackathonKey_Min32Chars!
       JWT_EXPIRATION:             86400000
