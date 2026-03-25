@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-cors==4.0.1
+transformers==4.40.1
+# CPU-only torch — much smaller (~180MB vs ~1.5GB for GPU version)
+torch==2.3.0+cpu
+opencsv==5.9
+sentencepiece==0.2.0
+gunicorn==22.0.0
+python-dotenv==1.0.1
